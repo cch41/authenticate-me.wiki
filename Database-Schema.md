@@ -9,7 +9,7 @@
 | email          | string    | not null, unique          |
 | hashedPassword | string    | not null, unique          |
 | created_at     | datetime  | not null                  |
-| updated-at     | datetime  | not null                  |
+| updated_at     | datetime  | not null                  |
 
 * index on `email, unique: true`
 
@@ -22,7 +22,7 @@
 | userId        | integer   | not null, foreign key |
 | locationId    | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `userId` references `users` table
 * `locationId` references `locations` table
@@ -33,11 +33,14 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | cost          | integer   | not null              |
-| location      | string    | not null              |
+| address       | string    | not null              |
+| city          | string    | not null              |
+| state         | string    | not null              |
+| country       | string    | not null              |
 | description   | string    | not null              |
 | userId        | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `userId` references `users` table and denotes the host
 
@@ -50,7 +53,7 @@
 | userId        | integer   | not null, foreign key |
 | locationId    | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `userId` references `users` table and denotes the guest
 * `locationId` references `locations` table
