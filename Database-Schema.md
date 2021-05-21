@@ -39,7 +39,7 @@
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
-* `userId` references `users` table
+* `userId` references `users` table and denotes the host
 
 ## `reviews`
 
