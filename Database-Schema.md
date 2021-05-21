@@ -24,7 +24,7 @@
 | updated-at    | datetime  | not null              |
 
 * `userId` references `users` table
-* `locationId` references `bookings` table
+* `locationId` references `locations` table
 
 ## `locations`
 
@@ -52,4 +52,4 @@
 | updated-at    | datetime  | not null              |
 
 * `userId` references `users` table
-* `locationId` references `bookings` table
+* `locationId` references `locations` table
