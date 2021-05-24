@@ -18,7 +18,7 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| date          | date      | not null              |
+| date          | dateonly  | not null              |
 | userId        | integer   | not null, foreign key |
 | locationId    | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
