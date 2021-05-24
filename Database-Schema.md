@@ -32,6 +32,7 @@
 | column name   | data type    | details               |
 |---------------|--------------|-----------------------|
 | id            | integer      | not null, primary key |
+| name          | string(50)   | not null              |
 | cost          | integer      | not null              |
 | address       | string       | not null              |
 | city          | string       | not null              |
