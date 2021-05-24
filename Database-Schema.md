@@ -44,6 +44,24 @@
 
 * `userId` references `users` table and denotes the host
 
+## `locationtags`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| locationId    | integer   | not null, foreign key |
+| tagId         | integer   | not null, foreign key |
+
+* `locationId` references `locations` table
+* `tagId` references `tags` table
+
+## `tags`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| name          | string    | not null              |
+
 ## `reviews`
 
 | column name   | data type | details               |
