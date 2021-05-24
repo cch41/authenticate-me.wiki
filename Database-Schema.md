@@ -2,14 +2,14 @@
 
 ## `users`
 
-| column name    | data type | details                   |
-|----------------|-----------|---------------------------|
-| id             | integer   | not null, primary key     |
-| username       | string    | not null, unique          |
-| email          | string    | not null, unique          |
-| hashedPassword | string    | not null, unique          |
-| created_at     | datetime  | not null                  |
-| updated_at     | datetime  | not null                  |
+| column name    | data type  | details                   |
+|----------------|------------|---------------------------|
+| id             | integer    | not null, primary key     |
+| username       | string(50) | not null, unique          |
+| email          | string(255)| not null, unique          |
+| hashedPassword | string     | not null, unique          |
+| created_at     | datetime   | not null                  |
+| updated_at     | datetime   | not null                  |
 
 * index on `email, unique: true`
 
@@ -29,18 +29,18 @@
 
 ## `locations`
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| cost          | integer   | not null              |
-| address       | string    | not null              |
-| city          | string    | not null              |
-| state         | string    | not null              |
-| country       | string    | not null              |
-| description   | string    | not null              |
-| userId        | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
+| column name   | data type    | details               |
+|---------------|--------------|-----------------------|
+| id            | integer      | not null, primary key |
+| cost          | integer      | not null              |
+| address       | string       | not null              |
+| city          | string       | not null              |
+| state         | string       | not null              |
+| country       | string       | not null              |
+| description   | string(1000) | not null              |
+| userId        | integer      | not null, foreign key |
+| created_at    | datetime     | not null              |
+| updated_at    | datetime     | not null              |
 
 * `userId` references `users` table and denotes the host
 
@@ -64,14 +64,14 @@
 
 ## `reviews`
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| content       | string    | not null              |
-| userId        | integer   | not null, foreign key |
-| locationId    | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
+| column name   | data type   | details               |
+|---------------|-------------|-----------------------|
+| id            | integer     | not null, primary key |
+| content       | string(500) | not null              |
+| userId        | integer     | not null, foreign key |
+| locationId    | integer     | not null, foreign key |
+| created_at    | datetime    | not null              |
+| updated_at    | datetime    | not null              |
 
 * `userId` references `users` table and denotes the guest
 * `locationId` references `locations` table
