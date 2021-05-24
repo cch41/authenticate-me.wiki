@@ -29,19 +29,19 @@
 
 ## `locations`
 
-| column name   | data type    | details               |
-|---------------|--------------|-----------------------|
-| id            | integer      | not null, primary key |
-| name          | string(50)   | not null              |
-| cost          | integer      | not null              |
-| address       | string       | not null              |
-| city          | string       | not null              |
-| state         | string       | not null              |
-| country       | string       | not null              |
-| description   | string(1000) | not null              |
-| userId        | integer      | not null, foreign key |
-| created_at    | datetime     | not null              |
-| updated_at    | datetime     | not null              |
+| column name   | data type        | details               |
+|---------------|------------------|-----------------------|
+| id            | integer          | not null, primary key |
+| name          | string(4,50)     | not null              |
+| cost          | integer          | not null              |
+| address       | string           | not null              |
+| city          | string           | not null              |
+| state         | string           | not null              |
+| country       | string           | not null              |
+| description   | string(50, 1000) | not null              |
+| userId        | integer          | not null, foreign key |
+| created_at    | datetime         | not null              |
+| updated_at    | datetime         | not null              |
 
 * `userId` references `users` table and denotes the host
 
