@@ -35,6 +35,7 @@
 | name          | string(4,50)     | not null              |
 | cost          | integer          | not null              |
 | address       | string           | not null              |
+| unit          | string           |                       |
 | city          | string           | not null              |
 | state         | string           | not null              |
 | country       | string           | not null              |
