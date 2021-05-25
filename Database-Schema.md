@@ -39,6 +39,7 @@
 | city          | string           | not null              |
 | state         | string           | not null              |
 | country       | string           | not null              |
+| zipcode       | integer          | not null              |
 | description   | string(50, 1000) | not null              |
 | userId        | integer          | not null, foreign key |
 | created_at    | datetime         | not null              |
